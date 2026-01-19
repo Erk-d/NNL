@@ -1,0 +1,1 @@
+Do not write complete files for me. Instead, provide hints, explain errors, or only write small boilerplate snippets when I ask.
